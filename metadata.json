@@ -1,0 +1,5 @@
+{
+  "name": "FireStation Guardian",
+  "description": "소방서 근무자들을 위한 스마트 근무 일정 및 휴가 관리 시스템. 최소 근무 인원 확인 및 AI 기반 일정 분석 기능을 제공합니다.",
+  "requestFramePermissions": []
+}
